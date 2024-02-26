@@ -7,10 +7,10 @@ Vacations are essential for individuals to recharge, relax and take a break from
 Currently people do online researches about the places they visit, they collect information from number of web platforms, blogs, videos and they try to bring them together, make decisions. 
 
 There are examples such as 
-[matadornetwork.com](matadornetwork.com)
-[trippy.com](trippy.com)
-[offexploring.com](offexploring.com)
-[steller.com](steller.com)
+[matadornetwork.com](matadornetwork.com), 
+[trippy.com](trippy.com), 
+[offexploring.com](offexploring.com), 
+[steller.com](steller.com) 
 which are about connecting travelers socially but not about creating location and community specific pages to the users. 
 
 ## The goal
