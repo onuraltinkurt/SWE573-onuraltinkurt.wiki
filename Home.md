@@ -1,1 +1,1 @@
-Welcome to the SWE573-REPO-OALTINKURT wiki!
+Welcome to the SWE573 wiki!
