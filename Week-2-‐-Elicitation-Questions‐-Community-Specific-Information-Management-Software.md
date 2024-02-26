@@ -6,6 +6,13 @@ Vacations are essential for individuals to recharge, relax and take a break from
 
 Currently people do online researches about the places they visit, they collect information from number of web platforms, blogs, videos and they try to bring them together, make decisions. 
 
+There are examples such as 
+[matadornetwork.com](matadornetwork.com)
+[trippy.com](trippy.com)
+[offexploring.com](offexploring.com)
+[steller.com](steller.com)
+which are about connecting travelers socially but not about creating location and community specific pages to the users. 
+
 ## The goal
 
 The trip building application's goal is to provide users a comfortable way of planning a trip. Users create their well organized trips with the assists of the other users’ posts and blogs. 
