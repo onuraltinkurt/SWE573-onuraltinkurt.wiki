@@ -1,6 +1,6 @@
 # Software Requirements Specification
 
-In this wiki, you can find the requirements specifications for a community specific information management web platform that is created for 2023-2024 SWE573 lecture project. 
+In this wiki, you can find the requirements specifications for a community specific information management web platform that is going to be created for 2023-2024 SWE573 lecture project. 
 
 ## Functional Requirements
 
