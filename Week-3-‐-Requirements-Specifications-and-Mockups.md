@@ -57,3 +57,23 @@ In this wiki, you can find the requirements specifications for a community speci
 
 ## Mockups
 
+<img width="942" alt="Screenshot 2024-03-04 at 11 20 12" src="https://github.com/ctrlaltkurt/SWE573-REPO-OALTINKURT/assets/84528459/fd01942c-11a8-48f1-bbbf-e469104b9c22">
+
+<img width="965" alt="Screenshot 2024-03-03at11 47 35" src="https://github.com/ctrlaltkurt/SWE573-REPO-OALTINKURT/assets/84528459/4b6951ca-6189-49aa-b8d6-d7944c55092e">
+
+<img width="858" alt="Screenshot 2024-03-04 at 12 41 12" src="https://github.com/ctrlaltkurt/SWE573-REPO-OALTINKURT/assets/84528459/f1001b1e-880d-436a-afa4-959da5a69776">
+
+<img width="855" alt="Screenshot 2024-03-04 at 16 03 53" src="https://github.com/ctrlaltkurt/SWE573-REPO-OALTINKURT/assets/84528459/69391b71-be63-4c97-8ba2-b94c63b581a6">
+
+<img width="853" alt="Screenshot 2024-03-04 at 16 25 26" src="https://github.com/ctrlaltkurt/SWE573-REPO-OALTINKURT/assets/84528459/9f83c1d9-e59e-4e34-80b9-d933d4fb37a5">
+
+<img width="863" alt="Screenshot 2024-03-04 at 18 30 24" src="https://github.com/ctrlaltkurt/SWE573-REPO-OALTINKURT/assets/84528459/f2ff20c2-6ac3-44e7-b863-e84927038326">
+
+<img width="856" alt="Screenshot 2024-03-04 at 18 32 21" src="https://github.com/ctrlaltkurt/SWE573-REPO-OALTINKURT/assets/84528459/13701e5b-bef7-4637-90dd-e80dbea1d6ac">
+
+<img width="845" alt="Screenshot 2024-03-04 at 18 33 33" src="https://github.com/ctrlaltkurt/SWE573-REPO-OALTINKURT/assets/84528459/d086c167-6e15-45c5-a864-14112b780962">
+
+
+
+
+
