@@ -11,34 +11,40 @@ In this wiki, you can find the requirements specifications for a community speci
 * Users should be able to log in to the system securely.
 * Users should be able to log out from the system.
 * Users should be able to change log in credentials.
-* Users should be able to send join request to a community.---------------------------------------?
-* Users should be able to create multiple communities.
-* Users should be able to join communities if any of the moderators allows join request.
-* Users should be able to become member of multiple communities.
-* Users should be able to report moderators to community owners.--------------------------------?
-* Users who are community members should be able to contribute to ------------------------------?
+* Users should be able to join to a community.---------------------------------------?---
+* Users should be able to become a member of multiple communities.
+* Users should be able to join private communities if any of the moderators allows join request.
+* Users should be able to create communities.
+* Users should be able to report moderators to community owners.
+* Users should be able to report a post to moderators.
+* Users should be able to post as one of community specific post types.
+* Users who are members of a specific community, should be able to propose a post type to a moderator of that community.
+* Users should be able to propose a post type to the moderator by creating a post type on his/her own and sending it to moderator.
 * Users should be able to answer to any post in the community that they are member of.
-* Users should be able to tag other users in the same community. 
 * Users should be able to edit their posts and comments but an indication showing that the post is edited and edit time should exist.
+* Users should be able to upvote or downvote a post.
 * Users should be able to search in the communities that they are member of.
 * Users should be able to search information in community in two ways which are basic search and advanced search.
+* Users should be able to have user, moderator and community owner roles at the same time.
 
-* The advanced search tool should be able to search filtered information.----------------
-* The search tool should find information that is shared in the community. ----------------------?
+* The basic search tool should be able to find information that is shared in the community as text. ----------------------?---
+* The advanced search tool should be able to search information in different formats than text.----------------?---
 
-* Moderators should be able to allow join requests to only to their communities.
+* Moderators should be able to allow or reject join requests to their private communities.
+* Moderators should be able to archive user's posts.
 * Moderators should be able to resign from moderator role.
-* Moderators should be able to dismiss a member(user) from their communities.---------------?
+* Moderators should be able to dismiss a member(user) from their communities.
+* Moderators should be able to create new post types for their communities.-------------------???
 
-* Community owners should become the moderator in the community he/she created.
-* Community owners should be able to delegate moderator role to community members(users).
+* Community owners should become the moderator in the community when he/she created.
+* Community owners should be able to delegate a moderator role to community members(users).
 * Community owners should be able to resign from ownership.
-* Community owners should be able to delegate community owner role to members(users).
-* Community owners should be able to create new post types for their communities.
+* Community owners should be able to delegate community owner role to members(users) or moderators.
 * Community owners should be able to choose if the community will be public or private when he/she creates the community.
 * Community owners should be able to invite users to private communities.
 * Community owners should be able to dismiss members(user) and moderators from the communities.
 
+* Communities should be able to be created as public or private.
 * Communities should have at least one community owner.
 * Communities should have unique names.
 * Communities should have a default post type when they are created. 
