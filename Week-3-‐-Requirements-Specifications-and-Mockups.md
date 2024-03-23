@@ -12,7 +12,7 @@ In this wiki, you can find the requirements specifications for a community speci
 4. Users should be able to change login credentials.
 ### Community Interaction and Membership
 5. The system should allow users to build communities.
-6.Users should be able to join a community and become a member of multiple communities.
+6. Users should be able to join a community and become a member of multiple communities.
 7. Users should be able to join private communities if any of the moderators allows join request.
 8. Users should be able to create communities.
 9. Communities should be able to be created as public or private.
