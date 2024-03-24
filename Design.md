@@ -12,4 +12,5 @@
 ## Sequence Diagram 3 - Joining a community
 <img width="697" alt="Screenshot 2024-03-24 at 21 42 51" src="https://github.com/ctrlaltkurt/SWE573-onuraltinkurt/assets/84528459/c212f686-d6fa-46ec-8c6c-187b1e06cbb0">
 
+## Class Diagram
 Class diagram will be added.
