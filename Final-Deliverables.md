@@ -5,6 +5,7 @@
 
 * User Manual : https://github.com/ctrlaltkurt/SWE573-onuraltinkurt/wiki/User-Manual
 -------------------------------------------------------
+* Project Report : 
 
 * Final Status of the Requirements : https://github.com/ctrlaltkurt/SWE573-onuraltinkurt/wiki/Final-Status-of-the-Requirements
 
